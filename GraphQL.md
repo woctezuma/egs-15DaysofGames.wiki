@@ -10,7 +10,7 @@ To enable introspection, pass introspection: true to ApolloServer in production"
 2) You can query the GraphQL API of EGS with:
 ```
 https://www.epicgames.com/graphql?operationName=searchStoreQuery
-&variables={"country":"FR", "counter": 3}
+&variables={"country":"FR", "counter": 3, "start": 0}
 &extensions={"persistedQuery":{"version":1,"sha256Hash":"0304d711e653a2914f3213a6d9163cc17153c60aef0ef52279731b02779231d2"}}
 ```
 or:
