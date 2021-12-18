@@ -20,7 +20,7 @@ To enable introspection, pass introspection: true to ApolloServer in production"
 ---> "{\"errorStatus\":500}"
 ```
 
-4) You can check upcoming promotions, despite the `403 Forbidden` error and the `null` entries: some entries are not `null`!
+4) You can check upcoming promotions, despite the `403 Forbidden` error and `null` entries: some entries are not `null`!
 ```
 https://www.epicgames.com/graphql?query={ Catalog { searchStore { paging {count total} 
 elements { title promotions {upcomingPromotionalOffers { promotionalOffers {startDate} }} } } } }
