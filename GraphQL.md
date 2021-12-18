@@ -17,9 +17,9 @@ or:
 ```
 https://www.epicgames.com/graphql?query={ Catalog { searchStore(count:3, start: 0) { paging {count total}
 elements { title promotions {
-promotionalOffers { promotionalOffers { startDate endDate
+promotionalOffers { promotionalOffers { startDate endDate 
 discountSetting { discountType discountPercentage } } }
-upcomingPromotionalOffers { promotionalOffers { startDate endDate
+upcomingPromotionalOffers { promotionalOffers { startDate endDate 
 discountSetting { discountType discountPercentage } } } } } } } }
 ```
 
