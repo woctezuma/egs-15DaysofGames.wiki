@@ -1,7 +1,7 @@
 1) You can query the GraphQL API of EGS with:
 ```
 https://www.epicgames.com/graphql?operationName=searchStoreQuery
-&variables={"country":"FR", "counter": 1000, "effectiveDate":"[2021-01-01,2022-01-01]","sortBy":"releaseDate","sortDir":"ASC"}
+&variables={"country":"FR", "counter": 3}
 &extensions={"persistedQuery":{"version":1,"sha256Hash":"0304d711e653a2914f3213a6d9163cc17153c60aef0ef52279731b02779231d2"}}
 ```
 or:
