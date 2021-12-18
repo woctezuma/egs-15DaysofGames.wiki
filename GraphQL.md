@@ -1,4 +1,4 @@
-1) You cannot parse the schema:
+1) You **cannot** parse the schema:
 ```
 https://www.epicgames.com/graphql?query={__schema { types { name } }}
 
@@ -25,7 +25,7 @@ discountSetting { discountType discountPercentage } } } } } } } }
 
 3) You can iterate with `count` and `start`!
 
-4) You can check upcoming promotions, despite the `403 Forbidden` error and `null` entries: some entries are not `null`!
+4) You can check upcoming promotions, despite the `403 Forbidden` error and `null` entries: some entries are **not** `null`!
 ```
 https://www.epicgames.com/graphql?query={ Catalog { searchStore { paging {count total} 
 elements { title promotions {upcomingPromotionalOffers { promotionalOffers {startDate} }} } } } }
