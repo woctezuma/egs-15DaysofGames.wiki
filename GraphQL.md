@@ -1,4 +1,13 @@
-1) You can query the GraphQL API of EGS with:
+1) You cannot parse the schema:
+```
+https://www.epicgames.com/graphql?query={__schema { types { name } }}
+
+---> "GraphQL introspection is not allowed by Apollo Server, but the query contained __schema or __type.
+To enable introspection, pass introspection: true to ApolloServer in production"
+---> "{\"errorStatus\":500}"
+```
+
+2) You can query the GraphQL API of EGS with:
 ```
 https://www.epicgames.com/graphql?operationName=searchStoreQuery
 &variables={"country":"FR", "counter": 3}
@@ -9,16 +18,7 @@ or:
 https://www.epicgames.com/graphql?query={ Catalog { searchStore(count:3, start: 0) { paging {count total} elements { title promotions { promotionalOffers { promotionalOffers { startDate endDate discountSetting { discountType discountPercentage } } } upcomingPromotionalOffers { promotionalOffers { startDate endDate discountSetting { discountType discountPercentage } } } } } } } }
 ```
 
-2) You can iterate with `count` and `start`!
-
-3) You cannot parse the schema:
-```
-https://www.epicgames.com/graphql?query={__schema { types { name } }}
-
----> "GraphQL introspection is not allowed by Apollo Server, but the query contained __schema or __type.
-To enable introspection, pass introspection: true to ApolloServer in production"
----> "{\"errorStatus\":500}"
-```
+3) You can iterate with `count` and `start`!
 
 4) You can check upcoming promotions, despite the `403 Forbidden` error and `null` entries: some entries are not `null`!
 ```
