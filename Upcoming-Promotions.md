@@ -1,38 +1,35 @@
 ```
-- [  0% off ] 2021-12-18 -> 2021-12-19 : Mystery Game
-- [ 90% off ] 2021-12-23 -> 2021-12-27 : Football Manager 2022
-- [ 60% off ] 2021-12-21 -> 2021-12-31 : Tiny Lands
-- [ 80% off ] 2021-12-20 -> 2021-12-31 : Fuga: Melodies of Steel
-- [ 80% off ] 2021-12-20 -> 2022-01-02 : Beast Breaker
-- [ 10% off ] 2021-12-22 -> 2022-01-05 : Sky Racket
-- [ 60% off ] 2021-12-22 -> 2022-01-05 : Tennis Manager 2021
-- [ 50% off ] 2021-12-18 -> 2022-01-06 : Remnant: From the Ashes - Complete Edition
-- [ 50% off ] 2021-12-18 -> 2022-01-06 : Remnant: From the Ashes – Subject 2923
-- [ 50% off ] 2021-12-18 -> 2022-01-06 : Remnant: From the Ashes – Swamps of Corsus
-- [ 60% off ] 2021-12-21 -> 2022-01-06 : Loop Hero
-- [ 60% off ] 2021-12-22 -> 2022-01-06 : Second Extinction™
-- [ 80% off ] 2021-12-22 -> 2022-01-06 : HUMANKIND™ Digital Deluxe Edition
-- [ 80% off ] 2021-12-22 -> 2022-01-06 : HUMANKIND™ Digital Deluxe Upgrade
-- [ 80% off ] 2021-12-22 -> 2022-01-06 : HUMANKIND™ Standard Edition
-- [ 60% off ] 2021-12-22 -> 2022-01-06 : Mutant Year Zero Seed of Evil
-- [ 40% off ] 2021-12-23 -> 2022-01-06 : Mutant Year Zero: Road To Eden
-- [ 40% off ] 2021-12-23 -> 2022-01-06 : Mutant Year Zero: Road to Eden
-- [ 25% off ] 2021-12-24 -> 2022-01-06 : Vampyr
-- [ 25% off ] 2021-12-24 -> 2022-01-06 : Vampyr
-- [ 49% off ] 2021-12-25 -> 2022-01-06 : Pathfinder: Kingmaker - Imperial Edition
-- [ 75% off ] 2021-12-25 -> 2022-01-06 : Pathfinder: Kingmaker - Enhanced Plus Edition
-- [ 75% off ] 2021-12-26 -> 2022-01-06 : Prey
-- [ 70% off ] 2021-12-23 -> 2022-01-07 : Deadly Flight
-- [ 80% off ] 2021-12-20 -> 2022-01-10 : 1500 Gems
-- [ 75% off ] 2021-12-20 -> 2022-01-10 : 2500 Gems
-- [ 90% off ] 2021-12-20 -> 2022-01-10 : 400 Gems
-- [ 85% off ] 2021-12-20 -> 2022-01-10 : 800 Gems
-- [ 67% off ] 2021-12-20 -> 2022-01-10 : 8000 Gems
-- [ 50% off ] 2022-01-12 -> 2022-01-19 : Chardalyn Dragonet Familiar Pack
-- [ 50% off ] 2022-01-12 -> 2022-01-19 : Pirate Parrot Familar Pack
-- [ 50% off ] 2022-01-12 -> 2022-01-19 : Tasha's Cauldron Familiar Pack
-- [ 50% off ] 2022-01-19 -> 2022-01-26 : Artificer Avren Skin & Feat Pack
-- [ 50% off ] 2022-01-19 -> 2022-01-26 : Gnome Ceremorph Zorbu Skin & Feat Pack
-- [ 50% off ] 2022-01-19 -> 2022-01-26 : Hadar Qillek Skin & Feat Pack
-- [ 50% off ] 2022-01-19 -> 2022-01-26 : Sentinel Prime Sentry Skin & Feat Pack
+- [  0% off ] 2021-12-19 @ 16h -> 2021-12-20 @ 16h : Mystery Game
+- [ 90% off ] 2021-12-23 @ 18h -> 2021-12-27 @ 18h : Football Manager 2022
+- [ 60% off ] 2021-12-21 @ 00h -> 2021-12-31 @ 00h : Tiny Lands
+- [ 80% off ] 2021-12-20 @ 15h -> 2021-12-31 @ 15h : Fuga: Melodies of Steel
+- [ 80% off ] 2021-12-20 @ 08h -> 2022-01-02 @ 08h : Beast Breaker
+- [ 10% off ] 2021-12-22 @ 00h -> 2022-01-05 @ 00h : Sky Racket
+- [ 60% off ] 2021-12-22 @ 17h -> 2022-01-05 @ 17h : Tennis Manager 2021
+- [ 60% off ] 2021-12-21 @ 16h -> 2022-01-06 @ 16h : Loop Hero
+- [ 60% off ] 2021-12-22 @ 16h -> 2022-01-06 @ 16h : Second Extinction™
+- [ 80% off ] 2021-12-22 @ 16h -> 2022-01-06 @ 16h : HUMANKIND™ Digital Deluxe Edition
+- [ 80% off ] 2021-12-22 @ 16h -> 2022-01-06 @ 16h : HUMANKIND™ Digital Deluxe Upgrade
+- [ 80% off ] 2021-12-22 @ 16h -> 2022-01-06 @ 16h : HUMANKIND™ Standard Edition
+- [ 60% off ] 2021-12-22 @ 16h -> 2022-01-06 @ 16h : Mutant Year Zero Seed of Evil
+- [ 40% off ] 2021-12-23 @ 16h -> 2022-01-06 @ 16h : Mutant Year Zero: Road To Eden
+- [ 40% off ] 2021-12-23 @ 16h -> 2022-01-06 @ 16h : Mutant Year Zero: Road to Eden
+- [ 25% off ] 2021-12-24 @ 16h -> 2022-01-06 @ 16h : Vampyr
+- [ 49% off ] 2021-12-25 @ 16h -> 2022-01-06 @ 16h : Pathfinder: Kingmaker - Imperial Edition
+- [ 75% off ] 2021-12-25 @ 16h -> 2022-01-06 @ 16h : Pathfinder: Kingmaker - Enhanced Plus Edition
+- [ 75% off ] 2021-12-26 @ 16h -> 2022-01-06 @ 16h : Prey
+- [ 70% off ] 2021-12-23 @ 21h -> 2022-01-07 @ 21h : Deadly Flight
+- [ 80% off ] 2021-12-20 @ 14h -> 2022-01-10 @ 14h : 1500 Gems
+- [ 75% off ] 2021-12-20 @ 14h -> 2022-01-10 @ 14h : 2500 Gems
+- [ 70% off ] 2021-12-20 @ 14h -> 2022-01-10 @ 14h : 3500 Gems
+- [ 90% off ] 2021-12-20 @ 14h -> 2022-01-10 @ 14h : 400 Gems
+- [ 85% off ] 2021-12-20 @ 14h -> 2022-01-10 @ 14h : 800 Gems
+- [ 67% off ] 2021-12-20 @ 14h -> 2022-01-10 @ 14h : 8000 Gems
+- [ 50% off ] 2022-01-12 @ 20h -> 2022-01-19 @ 20h : Chardalyn Dragonet Familiar Pack
+- [ 50% off ] 2022-01-12 @ 20h -> 2022-01-19 @ 20h : Pirate Parrot Familar Pack
+- [ 50% off ] 2022-01-12 @ 20h -> 2022-01-19 @ 20h : Tasha's Cauldron Familiar Pack
+- [ 50% off ] 2022-01-19 @ 20h -> 2022-01-26 @ 20h : Artificer Avren Skin & Feat Pack
+- [ 50% off ] 2022-01-19 @ 20h -> 2022-01-26 @ 20h : Gnome Ceremorph Zorbu Skin & Feat Pack
+- [ 50% off ] 2022-01-19 @ 20h -> 2022-01-26 @ 20h : Hadar Qillek Skin & Feat Pack
+- [ 50% off ] 2022-01-19 @ 20h -> 2022-01-26 @ 20h : Sentinel Prime Sentry Skin & Feat Pack
 ```
