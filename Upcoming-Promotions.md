@@ -8,28 +8,12 @@
 - [ 60% off ] 2021-12-22 @ 17h -> 2022-01-05 @ 17h : Tennis Manager 2021
 - [ 60% off ] 2021-12-21 @ 16h -> 2022-01-06 @ 16h : Loop Hero
 - [ 60% off ] 2021-12-22 @ 16h -> 2022-01-06 @ 16h : Second Extinction™
-- [ 80% off ] 2021-12-22 @ 16h -> 2022-01-06 @ 16h : HUMANKIND™ Digital Deluxe Edition
-- [ 80% off ] 2021-12-22 @ 16h -> 2022-01-06 @ 16h : HUMANKIND™ Digital Deluxe Upgrade
-- [ 80% off ] 2021-12-22 @ 16h -> 2022-01-06 @ 16h : HUMANKIND™ Standard Edition
+- [ 80% off ] 2021-12-22 @ 16h -> 2022-01-06 @ 16h : HUMANKIND™
 - [ 60% off ] 2021-12-22 @ 16h -> 2022-01-06 @ 16h : Mutant Year Zero Seed of Evil
-- [ 40% off ] 2021-12-23 @ 16h -> 2022-01-06 @ 16h : Mutant Year Zero: Road To Eden
 - [ 40% off ] 2021-12-23 @ 16h -> 2022-01-06 @ 16h : Mutant Year Zero: Road to Eden
 - [ 25% off ] 2021-12-24 @ 16h -> 2022-01-06 @ 16h : Vampyr
 - [ 49% off ] 2021-12-25 @ 16h -> 2022-01-06 @ 16h : Pathfinder: Kingmaker - Imperial Edition
 - [ 75% off ] 2021-12-25 @ 16h -> 2022-01-06 @ 16h : Pathfinder: Kingmaker - Enhanced Plus Edition
 - [ 75% off ] 2021-12-26 @ 16h -> 2022-01-06 @ 16h : Prey
 - [ 70% off ] 2021-12-23 @ 21h -> 2022-01-07 @ 21h : Deadly Flight
-- [ 80% off ] 2021-12-20 @ 14h -> 2022-01-10 @ 14h : 1500 Gems
-- [ 75% off ] 2021-12-20 @ 14h -> 2022-01-10 @ 14h : 2500 Gems
-- [ 70% off ] 2021-12-20 @ 14h -> 2022-01-10 @ 14h : 3500 Gems
-- [ 90% off ] 2021-12-20 @ 14h -> 2022-01-10 @ 14h : 400 Gems
-- [ 85% off ] 2021-12-20 @ 14h -> 2022-01-10 @ 14h : 800 Gems
-- [ 67% off ] 2021-12-20 @ 14h -> 2022-01-10 @ 14h : 8000 Gems
-- [ 50% off ] 2022-01-12 @ 20h -> 2022-01-19 @ 20h : Chardalyn Dragonet Familiar Pack
-- [ 50% off ] 2022-01-12 @ 20h -> 2022-01-19 @ 20h : Pirate Parrot Familar Pack
-- [ 50% off ] 2022-01-12 @ 20h -> 2022-01-19 @ 20h : Tasha's Cauldron Familiar Pack
-- [ 50% off ] 2022-01-19 @ 20h -> 2022-01-26 @ 20h : Artificer Avren Skin & Feat Pack
-- [ 50% off ] 2022-01-19 @ 20h -> 2022-01-26 @ 20h : Gnome Ceremorph Zorbu Skin & Feat Pack
-- [ 50% off ] 2022-01-19 @ 20h -> 2022-01-26 @ 20h : Hadar Qillek Skin & Feat Pack
-- [ 50% off ] 2022-01-19 @ 20h -> 2022-01-26 @ 20h : Sentinel Prime Sentry Skin & Feat Pack
 ```
