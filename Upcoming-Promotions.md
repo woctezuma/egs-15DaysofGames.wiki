@@ -1,23 +1,23 @@
 ```
 - [ 100% off ] 2021-12-23 @ 16h -> 2021-12-24 @ 16h : Mystery Game
-- [ 10% off ] 2021-12-23 @ 18h -> 2021-12-27 @ 18h : Football Manager 2022
-- [ 60% off ] 2021-12-23 @ 16h -> 2022-01-06 @ 16h : Mutant Year Zero: Road To Eden
-- [ 60% off ] 2021-12-23 @ 16h -> 2022-01-06 @ 16h : Mutant Year Zero: Road to Eden
-- [ 75% off ] 2021-12-24 @ 16h -> 2022-01-06 @ 16h : Vampyr
-- [ 75% off ] 2021-12-24 @ 16h -> 2022-01-06 @ 16h : Vampyr
-- [ 50% off ] 2021-12-25 @ 16h -> 2022-01-06 @ 16h : Pathfinder: Kingmaker Beneath the Stolen Lands DLC
-- [ 51% off ] 2021-12-25 @ 16h -> 2022-01-06 @ 16h : Pathfinder: Kingmaker - Imperial Edition
-- [ 25% off ] 2021-12-25 @ 16h -> 2022-01-06 @ 16h : Pathfinder: Kingmaker - Enhanced Plus Edition
-- [ 50% off ] 2021-12-25 @ 16h -> 2022-01-06 @ 16h : Pathfinder Kingmaker - Royal Ascension DLC 
-- [ 50% off ] 2021-12-25 @ 16h -> 2022-01-06 @ 16h : Pathfinder: Kingmaker - The Wildcards DLC
-- [ 50% off ] 2021-12-25 @ 16h -> 2022-01-06 @ 16h : Pathfinder: Kingmaker - Varnhold's Lot DLC
-- [ 25% off ] 2021-12-26 @ 16h -> 2022-01-06 @ 16h : Prey
-- [ 30% off ] 2021-12-23 @ 21h -> 2022-01-07 @ 21h : Deadly Flight
-- [ 50% off ] 2022-01-12 @ 20h -> 2022-01-19 @ 20h : Chardalyn Dragonet Familiar Pack
-- [ 50% off ] 2022-01-12 @ 20h -> 2022-01-19 @ 20h : Pirate Parrot Familar Pack
-- [ 50% off ] 2022-01-12 @ 20h -> 2022-01-19 @ 20h : Tasha's Cauldron Familiar Pack
-- [ 50% off ] 2022-01-19 @ 20h -> 2022-01-26 @ 20h : Artificer Avren Skin & Feat Pack
-- [ 50% off ] 2022-01-19 @ 20h -> 2022-01-26 @ 20h : Gnome Ceremorph Zorbu Skin & Feat Pack
-- [ 50% off ] 2022-01-19 @ 20h -> 2022-01-26 @ 20h : Hadar Qillek Skin & Feat Pack
-- [ 50% off ] 2022-01-19 @ 20h -> 2022-01-26 @ 20h : Sentinel Prime Sentry Skin & Feat Pack
+- [  10% off ] 2021-12-23 @ 18h -> 2021-12-27 @ 18h : Football Manager 2022
+- [  60% off ] 2021-12-23 @ 16h -> 2022-01-06 @ 16h : Mutant Year Zero: Road To Eden
+- [  60% off ] 2021-12-23 @ 16h -> 2022-01-06 @ 16h : Mutant Year Zero: Road to Eden
+- [  75% off ] 2021-12-24 @ 16h -> 2022-01-06 @ 16h : Vampyr
+- [  75% off ] 2021-12-24 @ 16h -> 2022-01-06 @ 16h : Vampyr
+- [  50% off ] 2021-12-25 @ 16h -> 2022-01-06 @ 16h : Pathfinder: Kingmaker Beneath the Stolen Lands DLC
+- [  51% off ] 2021-12-25 @ 16h -> 2022-01-06 @ 16h : Pathfinder: Kingmaker - Imperial Edition
+- [  25% off ] 2021-12-25 @ 16h -> 2022-01-06 @ 16h : Pathfinder: Kingmaker - Enhanced Plus Edition
+- [  50% off ] 2021-12-25 @ 16h -> 2022-01-06 @ 16h : Pathfinder Kingmaker - Royal Ascension DLC 
+- [  50% off ] 2021-12-25 @ 16h -> 2022-01-06 @ 16h : Pathfinder: Kingmaker - The Wildcards DLC
+- [  50% off ] 2021-12-25 @ 16h -> 2022-01-06 @ 16h : Pathfinder: Kingmaker - Varnhold's Lot DLC
+- [  25% off ] 2021-12-26 @ 16h -> 2022-01-06 @ 16h : Prey
+- [  30% off ] 2021-12-23 @ 21h -> 2022-01-07 @ 21h : Deadly Flight
+- [  50% off ] 2022-01-12 @ 20h -> 2022-01-19 @ 20h : Chardalyn Dragonet Familiar Pack
+- [  50% off ] 2022-01-12 @ 20h -> 2022-01-19 @ 20h : Pirate Parrot Familar Pack
+- [  50% off ] 2022-01-12 @ 20h -> 2022-01-19 @ 20h : Tasha's Cauldron Familiar Pack
+- [  50% off ] 2022-01-19 @ 20h -> 2022-01-26 @ 20h : Artificer Avren Skin & Feat Pack
+- [  50% off ] 2022-01-19 @ 20h -> 2022-01-26 @ 20h : Gnome Ceremorph Zorbu Skin & Feat Pack
+- [  50% off ] 2022-01-19 @ 20h -> 2022-01-26 @ 20h : Hadar Qillek Skin & Feat Pack
+- [  50% off ] 2022-01-19 @ 20h -> 2022-01-26 @ 20h : Sentinel Prime Sentry Skin & Feat Pack
 ```
