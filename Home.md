@@ -1,1 +1,1 @@
-Welcome to the egs-15DaysofGames wiki!
+![Educated guesses on December 20](img/guesses/2021-12-20-11-25-05.png)
