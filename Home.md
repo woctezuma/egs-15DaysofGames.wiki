@@ -11,7 +11,7 @@ In retrospect, there was a mistake (and one third of a mistake 😆):
 - on December 26, the game given away (the "base edition" of the game "Control") was not "new to EGS".
 
 > What allowed this giveaway to fly under the radar is that the "base edition" will **not** be discounted at all during the sales.
-> It is a special case, since the publisher focuses on the "ultimate edition" (which includes DLC) & uses the "base edition" for:
+> It is a special case, because the publisher focuses on the "ultimate edition" (with DLC) and uses the "base edition" for:
 > - bundles with Humble Choice,
 > - giveaways on Epic Games store,
 > - subscriptions with PC Game Pass.
