@@ -1,12 +1,18 @@
 ### Educated Guesses
 
-Posed on December 20, 2021 at 11h25 AM.
+Posted on December 20, 2021 at 11h25 AM.
 
 ![Educated guesses on December 20](img/guesses/2021-12-20-11-25-05.png)
 
+### Late Leaks
+
+Posted on December 26, 2021 at 4h36 AM.
+
+![Late leaks on December 26](img/leaks/dealabs_maaboo.png)
+
 ### Retrospective Look
 
-In retrospect, there was a mistake (and one third of a mistake 😆):
+In retrospect, there was a mistake (and one third of a mistake 😆) in the educated guesses:
 
 - on December 26, the game given away (the "base edition" of the [game "Control"][epic-store-control]) was not "new to EGS".
 
