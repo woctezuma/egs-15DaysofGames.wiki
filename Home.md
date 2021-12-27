@@ -6,7 +6,7 @@ Posed on December 20, 2021 at 11h25 AM.
 
 ### Retrospective Look
 
-In retrospect, there were a mistake (and a third):
+In retrospect, there was a mistake (and one third of a mistake 😆):
 
 - on December 26, the game given away (the "base edition" of the game "Control") was not "new to EGS".
 
