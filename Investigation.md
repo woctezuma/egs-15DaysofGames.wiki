@@ -251,6 +251,7 @@ Additionally, the upcoming promotions are hints, but slightly unreliable:
 - DLC for "Remnant from the Ashes" were discounted on the day of the giveaway,
 - DLC for "Control" were discounted at the start of the sales, i.e. 10 days before the giveaway,
 - DLC for "Pathfinder Kingmaker" were discounted the day after the giveaway.
+
 However:
 - some promos start late because they are scheduled to start simultaneously as the Steam Winter sales on December 22,
 - a few games are not discounted after the giveaway (Control Standard Edition), though this is rare.
