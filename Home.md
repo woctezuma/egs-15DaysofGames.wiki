@@ -6,7 +6,7 @@ Posted on December 20, 2021 at 11h25 AM.
 
 ### Late Leaks
 
-Posted on December 26, 2021 at 4h36 AM.
+Posted on December 26, 2021 at 4h36 AM: <https://www.dealabs.com/comments/permalink/35830785>
 
 ![Late leaks on December 26](img/leaks/dealabs_maaboo.png)
 
