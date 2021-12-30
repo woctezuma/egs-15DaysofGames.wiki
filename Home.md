@@ -10,6 +10,16 @@ Posted on December 26, 2021 at 4h36 AM.
 
 ![Late leaks on December 26](img/leaks/dealabs_maaboo.png)
 
+Posted on Bilibili (Chinese Youtube) on December 25, 2021 at 20h14 PM: <https://www.bilibili.com/video/BV1wq4y1m7sm>
+
+![Late leaks on Bilibili on December 25](img/leaks/bilibili.png)
+
+Posted on Tieba (Chinese Reddit) on December 25, 2021 at 3h26 AM: <https://tieba.baidu.com/p/7671504451>
+
+![Late leaks on Tieba on December 25](img/leaks/tieba_szl9898.png)
+
+NB: all the timestamps above have been adjusted to my timezone (UTC+1).
+
 ### Retrospective Look
 
 In retrospect, there was a mistake (and one third of a mistake 😆) in the educated guesses:
