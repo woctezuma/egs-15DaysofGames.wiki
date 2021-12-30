@@ -216,21 +216,29 @@ The original leak would have happened in instant-messaging chat groups on Tencen
 
 Rumors mention that:
 
-> It looks like someone asked the customer service of Epic, and was told the biggest one will come out on the 31th Dec, which will be Tomb Raider Trilogy.
-> -- 
-> maaboo (in private messages on Dealabs)
+```
+It looks like someone asked the customer service of Epic, and was told the biggest [giveaway] will come out on December 31, which will be Tomb Raider Trilogy.
+-- 
+maaboo (in private messages on Dealabs)
+```
 
-> it's likely someone who has connect with Epic workers leaked it while chatting with friends
-> -- 
-> cvisy_GN (on Discord)
+```
+It is likely someone who has connections with Epic workers who leaked it while chatting with friends.
+-- 
+cvisy_GN (on Discord)
+```
 
-> I heard it was leaked by an internal source. Highly likely just be an occasion from an online meeting
-> -- 
-> maaboo (in private messages on Dealabs)
+```
+I heard it was leaked by an internal source. Highly likely just [at the opportunity of] an online meeting.
+-- 
+maaboo (in private messages on Dealabs)
+```
 
-> It was an Epic employee who shared the list after all
-> -- 
-> billbil-kun (on Discord, under a different surname)
+```
+It was an Epic employee who shared the list.
+-- 
+billbil-kun (on Discord, under a different surname)
+```
 
 ### Logic
 
