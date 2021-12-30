@@ -10,7 +10,7 @@ Posted on December 26, 2021 at 4h36 AM.
 
 ![Late leaks on December 26](img/leaks/dealabs_maaboo.png)
 
-Posted on Bilibili (Chinese Youtube) on December 25, 2021 at 20h14 PM: <https://www.bilibili.com/video/BV1wq4y1m7sm>
+Posted on Bilibili (Chinese Youtube) on December 25, 2021 at 20h14: <https://www.bilibili.com/video/BV1wq4y1m7sm>
 
 ![Late leaks on Bilibili on December 25](img/leaks/bilibili.png)
 
