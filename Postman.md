@@ -30,9 +30,44 @@ For instance:
 - `a6f6c6bba62d4814bed688325715da36` is the offer ID for [Shenmue III][egdata-shenmue-iii], offered on December 16, 2021,
 - `ce021049651345c9b0e2aa1f295f437f` is the offer ID for the [Tomb Raider Trilogy][egdata-tomb-raider], offered on December 30, 2021.
 
+### Observations
+
+The namespace for `freegames/vaulted` is `d5241c76f178492ea1540fce45616757`.
+It was also the case for previous years.
+
+Offer IDs are stated above.
+
+Item IDs are the same for each one of the `freegames/vaulted`, namely [`8341d7c7e4534db7848cc428aa4cbe5a`][egdata-freegames-itemid].
+This can be seen found via the hyperlinks aforementioned.
+
+![EGdata][egdata-illustration]
+
+### Postman requests
+
+The following requests can be performed with Python or [Postman][postman-website].
+
+#### Offers
+
+To query info for an offer ID of interest, send a POST request to:
+`https://catalog-public-service-prod.ol.epicgames.com/catalog/api/shared/namespace/d5241c76f178492ea1540fce45616757/bulk/offers`
+where:
+- the Authorization header contains a `Token` field, with your personal (and secret) access token, of the shape `eg1~XXX`,
+- the Body contains an `id` field, with the offer ID of interest, e.g. `ce021049651345c9b0e2aa1f295f437f` for Tomb Raider Trilogy.
+
+#### Items
+
+Similarly, to query info for an item ID of interest, send a POST request to:
+`https://catalog-public-service-prod.ol.epicgames.com/catalog/api/shared/namespace/d5241c76f178492ea1540fce45616757/bulk/items`
+where:
+- the Authorization header is as previously described,
+- the Body contains an `id` field, with the item ID of interest, which is `8341d7c7e4534db7848cc428aa4cbe5a` in our case.
+
 <!-- Definitions -->
 
 [epic-games-store-login]: <https://www.epicgames.com/login>
 [epic-games-store-free-games]: <https://www.epicgames.com/store/free-games>
 [egdata-shenmue-iii]: <https://database.egdata.app/offer/a6f6c6bba62d4814bed688325715da36>
 [egdata-tomb-raider]: <https://database.egdata.app/offer/ce021049651345c9b0e2aa1f295f437f>
+[egdata-freegames-itemid]: <https://database.egdata.app/item/8341d7c7e4534db7848cc428aa4cbe5a>
+[egdata-illustration]: <https://github.com/woctezuma/egs-15DaysofGames/wiki/egdata-itemid.png>
+[postman-website]: <https://web.postman.co>
