@@ -49,7 +49,9 @@ The following requests can be performed with Python or [Postman][postman-website
 #### Offers
 
 To query info for an offer ID of interest, send a POST request to:
-`https://catalog-public-service-prod.ol.epicgames.com/catalog/api/shared/namespace/d5241c76f178492ea1540fce45616757/bulk/offers`
+```
+https://catalog-public-service-prod.ol.epicgames.com/catalog/api/shared/namespace/d5241c76f178492ea1540fce45616757/bulk/offers
+```
 where:
 - the Authorization header contains a `Token` field, with your personal (and secret) access token, of the shape `eg1~XXX`,
 - the Body contains an `id` field, with the offer ID of interest, e.g. `ce021049651345c9b0e2aa1f295f437f` for Tomb Raider Trilogy.
@@ -57,7 +59,9 @@ where:
 #### Items
 
 Similarly, to query info for an item ID of interest, send a POST request to:
-`https://catalog-public-service-prod.ol.epicgames.com/catalog/api/shared/namespace/d5241c76f178492ea1540fce45616757/bulk/items`
+```
+https://catalog-public-service-prod.ol.epicgames.com/catalog/api/shared/namespace/d5241c76f178492ea1540fce45616757/bulk/items
+```
 where:
 - the Authorization header is as previously described,
 - the Body contains an `id` field, with the item ID of interest, which is `8341d7c7e4534db7848cc428aa4cbe5a` in our case.
