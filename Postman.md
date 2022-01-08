@@ -69,5 +69,5 @@ where:
 [egdata-shenmue-iii]: <https://database.egdata.app/offer/a6f6c6bba62d4814bed688325715da36>
 [egdata-tomb-raider]: <https://database.egdata.app/offer/ce021049651345c9b0e2aa1f295f437f>
 [egdata-freegames-itemid]: <https://database.egdata.app/item/8341d7c7e4534db7848cc428aa4cbe5a>
-[egdata-illustration]: <https://github.com/woctezuma/egs-15DaysofGames/wiki/egdata-itemid.png>
+[egdata-illustration]: <https://github.com/woctezuma/egs-15DaysofGames/wiki/img/egdata-itemid.png>
 [postman-website]: <https://web.postman.co>
