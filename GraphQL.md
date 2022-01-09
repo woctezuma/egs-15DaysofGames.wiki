@@ -32,9 +32,14 @@ discountSetting {discountType discountPercentage} } }
 
 4) You can check upcoming promotions, despite the `403 Forbidden` error and `null` entries: some entries are **not** `null`!
 ```
-https://www.epicgames.com/graphql?query={ Catalog { searchStore { paging {count total} 
-elements { title promotions {upcomingPromotionalOffers {promotionalOffers {startDate} }} } } } }
-
+https://www.epicgames.com/graphql?query={ Catalog { 
+searchStore { 
+paging {count total} 
+elements { title promotions {
+upcomingPromotionalOffers {promotionalOffers {startDate}} 
+} } } } }
+```
+```
 ---> "CatalogOffer/promotions: Request failed with status code 403"
 ---> "{\"errorCode\":\"errors.com.epicgames.common.missing_permission\",
 \"errorMessage\":\"Sorry your login does not posses
