@@ -1,6 +1,6 @@
 1) You **cannot** parse the schema:
 ```
-https://www.epicgames.com/graphql?query={__schema { types { name } }}
+https://www.epicgames.com/graphql?query={ __schema { types {name} }}
 
 ---> "GraphQL introspection is not allowed by Apollo Server, but the query contained __schema or __type.
 To enable introspection, pass introspection: true to ApolloServer in production"
@@ -11,24 +11,24 @@ To enable introspection, pass introspection: true to ApolloServer in production"
 ```
 https://www.epicgames.com/graphql?operationName=searchStoreQuery
 &variables={"start": 0, "counter": 3, "country":"FR"}
-&extensions={"persistedQuery":{"version":1,"sha256Hash":"6e7c4dd0177150eb9a47d624be221929582df8648e7ec271c821838ff4ee148e"}}
+&extensions={"persistedQuery": {"version": 1,"sha256Hash": "6e7c4dd0177150eb9a47d624be221929582df8648e7ec271c821838ff4ee148e"}}
 ```
 or:
 ```
-https://www.epicgames.com/graphql?query={ Catalog { searchStore(start: 0, count:3) { paging {count total}
+https://www.epicgames.com/graphql?query={ Catalog { searchStore(start: 0, count: 3) { paging {count total}
 elements { title promotions {
 promotionalOffers { promotionalOffers { startDate endDate 
-discountSetting { discountType discountPercentage } } }
+discountSetting {discountType discountPercentage} } }
 upcomingPromotionalOffers { promotionalOffers { startDate endDate 
-discountSetting { discountType discountPercentage } } } } } } } }
+discountSetting {discountType discountPercentage} } } } } } } }
 ```
 
-3) You can iterate with `counter` (or `count`) and `start`!
+3) You can iterate with `start` and `counter` (or `count`)!
 
 4) You can check upcoming promotions, despite the `403 Forbidden` error and `null` entries: some entries are **not** `null`!
 ```
 https://www.epicgames.com/graphql?query={ Catalog { searchStore { paging {count total} 
-elements { title promotions {upcomingPromotionalOffers { promotionalOffers {startDate} }} } } } }
+elements { title promotions {upcomingPromotionalOffers {promotionalOffers {startDate} }} } } } }
 
 ---> "CatalogOffer/promotions: Request failed with status code 403"
 ---> "{\"errorCode\":\"errors.com.epicgames.common.missing_permission\",
