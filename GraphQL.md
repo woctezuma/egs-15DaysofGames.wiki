@@ -23,7 +23,7 @@ upcomingPromotionalOffers { promotionalOffers { startDate endDate
 discountSetting {discountType discountPercentage} } } } } } } }
 ```
 
-3) You can iterate with `start` and `counter` (or `count`)!
+3) You can iterate with `start` and `count`!
 
 4) You can check upcoming promotions, despite the `403 Forbidden` error and `null` entries: some entries are **not** `null`!
 ```
