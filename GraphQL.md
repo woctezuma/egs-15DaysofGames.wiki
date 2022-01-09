@@ -17,12 +17,15 @@ https://www.epicgames.com/graphql?operationName=searchStoreQuery
 ```
 or:
 ```
-https://www.epicgames.com/graphql?query={ Catalog { searchStore(start: 0, count: 3) { paging {count total}
+https://www.epicgames.com/graphql?query={ Catalog { 
+searchStore(start: 0, count: 3) { 
+paging {count total}
 elements { title promotions {
 promotionalOffers { promotionalOffers { startDate endDate 
 discountSetting {discountType discountPercentage} } }
 upcomingPromotionalOffers { promotionalOffers { startDate endDate 
-discountSetting {discountType discountPercentage} } } } } } } }
+discountSetting {discountType discountPercentage} } }
+} } } } }
 ```
 
 3) You can iterate with `start` and `count`!
