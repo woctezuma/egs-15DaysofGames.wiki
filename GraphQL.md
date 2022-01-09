@@ -13,7 +13,7 @@ To enable introspection, pass introspection: true to ApolloServer in production"
 https://www.epicgames.com/graphql?operationName=searchStoreQuery
 &variables={"start": 0, "count": 3, "country":"FR"}
 &extensions={"persistedQuery": 
-{"version": 1,"sha256Hash": "6e7c4dd0177150eb9a47d624be221929582df8648e7ec271c821838ff4ee148e"}}
+{"version": 1,"sha256Hash": "6e7c4dd0177150eb9a47d624be221929582df8648e7ec271c821838ff4ee148e"} }
 ```
 or:
 ```
