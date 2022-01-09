@@ -41,7 +41,8 @@ the permissions 'priceengine:shared:promotionrule READ' needed to perform the re
 5) You can filter by `namespace`!
 
 ```
-https://www.epicgames.com/graphql?query={ Catalog { searchStore(namespace: "d5241c76f178492ea1540fce45616757", start: 0, count: 3) {
+https://www.epicgames.com/graphql?query={ Catalog {
+searchStore(namespace: "d5241c76f178492ea1540fce45616757", start: 0, count: 3) {
 paging {count total}
 elements {id namespace title productSlug items {id}}
 } } }
