@@ -38,7 +38,7 @@ It was also the case for previous years.
 Offer IDs are stated above.
 
 Item IDs are the same for each one of the `freegames/vaulted`, namely [`8341d7c7e4534db7848cc428aa4cbe5a`][egdata-freegames-itemid].
-This can be seen found via the hyperlinks aforementioned.
+This can be seen via the hyperlinks aforementioned.
 
 ![EGdata][egdata-illustration]
 
