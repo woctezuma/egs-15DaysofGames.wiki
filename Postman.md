@@ -66,6 +66,25 @@ where:
 - the Authorization header is as previously described,
 - the Body contains an `id` field, with the item ID of interest, which is `8341d7c7e4534db7848cc428aa4cbe5a` in our case.
 
+#### List searchable elements
+
+A list of elements (offers, items) can be queried with GET requests.
+
+However, the only elements which are returned are these which have been made explicitly *searchable* by Epic Games!
+
+##### Offers
+
+```
+https://catalog-public-service-prod.ol.epicgames.com/catalog/api/shared/namespace/d5241c76f178492ea1540fce45616757/offers?start=0&count=100
+```
+
+##### Items
+
+```
+https://catalog-public-service-prod.ol.epicgames.com/catalog/api/shared/namespace/d5241c76f178492ea1540fce45616757/items?start=0&count=100
+```
+
+
 <!-- Definitions -->
 
 [epic-games-store-login]: <https://www.epicgames.com/login>
