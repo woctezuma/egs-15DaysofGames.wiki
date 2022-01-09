@@ -48,7 +48,7 @@ The following requests can be performed with Python or [Postman][postman-website
 
 #### Offers
 
-To query info for an offer ID of interest, send a POST request to:
+To query info for an offer ID of interest, send a POST request to `/bulk/offers` with:
 ```
 https://catalog-public-service-prod.ol.epicgames.com/catalog/api/shared/namespace/d5241c76f178492ea1540fce45616757/bulk/offers
 ```
@@ -58,7 +58,7 @@ where:
 
 #### Items
 
-Similarly, to query info for an item ID of interest, send a POST request to:
+Similarly, to query info for an item ID of interest, send a POST request to `/bulk/items` with:
 ```
 https://catalog-public-service-prod.ol.epicgames.com/catalog/api/shared/namespace/d5241c76f178492ea1540fce45616757/bulk/items
 ```
@@ -68,7 +68,7 @@ where:
 
 #### List searchable elements
 
-A list of elements (offers, items) can be queried with GET requests.
+A list of elements (offers, items) can be queried with GET requests to `/offers` and `/items`.
 
 However, the only elements which are returned are these which have been made explicitly *searchable* by Epic Games!
 
