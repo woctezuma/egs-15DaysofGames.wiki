@@ -264,7 +264,7 @@ NB: it used to be possible to find the game title in the metadata of the image f
 2. Figuring out the upcoming promos
 
 An upcoming promo during a sales event is a hint that the game should be given away on the previous day.
-Except for "Loop Hero" was which discounted at the start of the sales, and then had a more import discount after the giveaway, the free games were not discounted before the giveaway (to avoid having to deal with too many refunds, I guess).
+Except for "Loop Hero" was which discounted at the start of the sales, and then had a more important discount after the giveaway, the free games were not discounted before the giveaway (to avoid having to deal with too many refunds, I guess).
 Additionally, the upcoming promotions are hints, but slightly unreliable:
 - DLC for "Remnant from the Ashes" were discounted on the day of the giveaway,
 - DLC for "Control" were discounted at the start of the sales, i.e. 10 days before the giveaway,
