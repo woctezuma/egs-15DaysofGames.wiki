@@ -13,7 +13,7 @@ https://store.epicgames.com/graphql?operationName=getRelatedOfferIdsByCategory
 or to get `lastModifiedDate` on top of the previous response:
 
 ```
-https://www.epicgames.com/graphql?query={Catalog {catalogOffers() { elements { lastModifiedDate  id countriesBlacklist countriesWhitelist customAttributes {key value} isCodeRedemptionOnly prePurchase}paging {total}}}}
+https://www.epicgames.com/graphql?query=
 {
   Catalog {
     catalogOffers(
