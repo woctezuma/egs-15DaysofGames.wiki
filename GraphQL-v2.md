@@ -44,3 +44,23 @@ https://www.epicgames.com/graphql?query=
   }
 }
 ```
+
+or in a more concise manner:
+
+```
+https://www.epicgames.com/graphql?query=
+{
+  Catalog {
+    catalogOffers(
+      namespace: "d5241c76f178492ea1540fce45616757",
+      locale: "fr",
+      params: {codeRedemptionOnly: true, allowCountries:"FR", category:"", country:"FR", sortBy:"pcReleaseDate", sortDir:"DESC"}
+    ) {
+      elements {
+        lastModifiedDate
+        id
+        countriesBlacklist
+    }
+  }
+}
+```
