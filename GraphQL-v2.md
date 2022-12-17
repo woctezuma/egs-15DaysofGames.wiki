@@ -4,7 +4,8 @@ These are additional tricks referenced in December 2022.
 
 ```
 https://store.epicgames.com/graphql?operationName=getRelatedOfferIdsByCategory
-&variables={"allowCountries":"FR","category":"","country":"FR","locale":"fr","namespace":"d5241c76f178492ea1540fce45616757","sortBy":"pcReleaseDate","sortDir":"DESC"}
+&variables={"allowCountries":"FR","category":"","country":"FR","locale":"fr",
+"namespace":"d5241c76f178492ea1540fce45616757","sortBy":"pcReleaseDate","sortDir":"DESC"}
 &extensions={"persistedQuery":
 {"version":1,"sha256Hash":"ff4dea7ebf14b25dc1cbedffe1d90620318a7bffea481fea02ac6e87310326f4"} }
 ```
