@@ -60,6 +60,7 @@ https://www.epicgames.com/graphql?query=
         lastModifiedDate
         id
         countriesBlacklist
+        }
     }
   }
 }
