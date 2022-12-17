@@ -53,7 +53,6 @@ https://www.epicgames.com/graphql?query=
   Catalog {
     catalogOffers(
       namespace: "d5241c76f178492ea1540fce45616757",
-      locale: "fr",
     ) {
       elements {
         id
