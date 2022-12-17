@@ -60,6 +60,10 @@ https://www.epicgames.com/graphql?query=
         lastModifiedDate
         id
         countriesBlacklist
+        customAttributes {
+          key
+          value
+        }
         }
     }
   }
