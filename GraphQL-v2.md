@@ -19,7 +19,7 @@ https://www.epicgames.com/graphql?query=
     catalogOffers(
       namespace: "d5241c76f178492ea1540fce45616757",
       locale: "fr",
-      params: {allowCountries:"FR", category:"", country:"FR", sortBy:"pcReleaseDate", sortDir:"DESC", codeRedemptionOnly: "*"}
+      params: {codeRedemptionOnly: true, allowCountries:"FR", category:"", country:"FR", sortBy:"pcReleaseDate", sortDir:"DESC"}
     ) {
       elements {
         lastModifiedDate
