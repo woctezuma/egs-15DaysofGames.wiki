@@ -57,7 +57,6 @@ https://www.epicgames.com/graphql?query=
       params: {codeRedemptionOnly: true, allowCountries:"FR", category:"", country:"FR", sortBy:"pcReleaseDate", sortDir:"DESC"}
     ) {
       elements {
-        lastModifiedDate
         id
         countriesBlacklist
         customAttributes {
