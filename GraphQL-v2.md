@@ -2,6 +2,10 @@
 
 These are additional tricks referenced in December 2022.
 
+## `getRelatedOfferIdsByCategory`
+
+The operation `getRelatedOfferIdsByCategory` allows to find blacklisted countries, e.g. South Korea (`KR`).
+
 ```
 https://store.epicgames.com/graphql?operationName=getRelatedOfferIdsByCategory
 &variables={"allowCountries":"FR","category":"","country":"FR","locale":"fr",
